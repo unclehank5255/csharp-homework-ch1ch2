@@ -5,7 +5,7 @@ double y = Convert.ToDouble(Console.ReadLine());
 double u = Convert.ToDouble(Console.ReadLine());
 double v = Convert.ToDouble(Console.ReadLine());
 double z = 0;
-if ((x + y) > (u + v))
+if ((x + y) /(u + v)>=2 )
 {
     z = x + y;
 }
@@ -13,3 +13,4 @@ else
 {
     z = u + v;
 }
+Console.WriteLine($"結果={z}");

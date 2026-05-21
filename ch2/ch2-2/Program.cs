@@ -11,9 +11,9 @@ if (y > 0 && x > 0)
 else if(y < 0 && x < 0)
 {
     z-=1;
-    Console.WriteLine($"z=z");
+    Console.WriteLine($"z={z}");
 }
 else
 {
-    Console.WriteLine($"z=z");
+    Console.WriteLine($"z={z}");
 }

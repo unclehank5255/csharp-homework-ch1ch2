@@ -13,3 +13,4 @@ else
 {
     z = u + v;
 }
+Console.WriteLine($"結果={z}");
